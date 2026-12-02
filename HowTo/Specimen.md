@@ -23,6 +23,8 @@ Parts preserved – Select the organ(s) or part(s) of the plant that are represe
 
 **Other repository link** – Type or paste a url to an existing record for this specimen on any other online database, such as a museum’s online catalog. Multiple entries can be separated by a comma.
 
+**GBIF ID** - The unique numerical identifier assigned to a specimen record within the Global Biodiversity Information Facility (GBIF) database. Click the green magnifying glass icon to search GBIF by the specimen number entered in your Specimen entry form. Note that if the exact format of the Specimen number differs from what is held in GBIF (e.g., use of spaces, repository abbreviation included or not), then the search will not return results.
+
 **Notes** – Enter notes about the specimen that the enterer deems necessary to record. This is the appropriate place to discuss the history of the Specimen Name, such as providing a field number or previous repository number if a Specimen has been moved. It is particularly important to do this if a publication refers to that Specimen using a different number than the Specimen name. This field can be used for research notes or memos to your collaborators, and you may edit or delete such notes at any time. 
 
 ## OPTIONAL FIELDS: IDIGBIO
