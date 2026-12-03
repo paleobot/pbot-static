@@ -48,7 +48,12 @@ It is critical for the quality index to be consistent across fossil sites and fo
 
 **Plant Fossil Names genus link** – If available, add the direct link to the genus record in the [Plant Fossil Names Registry](https://www.plantfossilnames.org) or the [International Fossil Plant Names Index](https://ifpni.org/index.htm).
 
-**Specific epithet** – Type the specific epithet, if known. 
+**Specific epithet** – Type the specific epithet, if known. If applicable, also add infraspecific rank and epithet here too. Following the ICN, infraspecific names should be constructed as follows: genus name, specific epithet, connecting term indicating the rank, infraspecific epithet. For example, Montia parvifolia subsp. flagellaris or Solanum melongena var. insanum. Recommended abbreviations for ranks below species are:
+-	Subspecies: subsp.
+-	Variety: var. 
+-	Subvariety: subvar.
+-	Form: f.
+-	Subform: subf.
 
 **Plant Fossil Names species link** – If available, add the direct link to the species record in the [Plant Fossil Names Registry](https://www.plantfossilnames.org) or the [International Fossil Plant Names Index](https://ifpni.org/index.htm).
 
