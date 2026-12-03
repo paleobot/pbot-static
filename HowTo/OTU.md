@@ -74,6 +74,8 @@ Arens, N.C., and Allen, S.E. 2014. A florule from the base of the Hell Creek For
 
 Ash, A.W., Ellis, B., Hickey, L.J., Johnson, K.R., Wilf, P., and Wing, S.L. 1999. Manual of Leaf Architecture: Morphological Description and Categorization of Dicotyledonous and Net-Veined Monocotyledonous Angiosperms. Smithsonian Institution, Washington, D.C.
 
+Bengston, P. 1988. Open nomenclature. Palaeontology 31: 223-227.
+
 Cleal, C.J., and Thomas, B.A. 2010. Botanical nomenclature and plant fossils. Taxon 59(1): 261–268. doi:10.1002/tax.591024.
 
 Cleal, C.J., and Thomas, B.A. 2021. Naming of parts: the use of fossil-taxa in palaeobotany. Fossil Imprint 77(1): 166–186.
@@ -85,3 +87,5 @@ Herendeen, P. S., D. B. O. S. Cardoso, F. Herrera, and S. L. Wing. 2022. Fossil 
 Johnson, K.R. 1989. High-resolution megafloral biostratigraphy spanning the Cretaceous–Tertiary boundary in the northern Great Plains. Yale University.
 
 Knowlton, F. H. 1899. Fossil flora of the Yellowstone National Park. Monograph 32 of the United States Geological Survey, Part 2, Chapter 14. Government Printing Office.
+
+Sigovini, M., Keppel, E., and Tagliapietra, D. 2016. Open nomenclature in the biodiversity era. Methods in Ecology and Evolution 7: 1217-1225.
